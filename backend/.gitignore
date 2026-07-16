@@ -1,0 +1,9 @@
+target/
+uploads/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.env
+application-local.yml

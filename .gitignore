@@ -1,0 +1,16 @@
+# Backend build and local files
+backend/target/
+backend/.idea/
+backend/uploads/
+
+# Frontend dependencies, build output, and local environment values
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.idea/
+
+# Editor and operating system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
